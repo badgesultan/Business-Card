@@ -1,0 +1,46 @@
+body {
+    margin: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+  
+}
+
+/* 
+.avatar{
+     width: 150px;    
+}
+    
+.card{
+    width: 400px;
+    margin-left: a u=to;
+    margin-right: auto;
+    border: 1px dotted blue;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    display: inline;
+    
+} */
+
+.avatar {
+    width: 150px;
+}
+
+.avatar:hover{
+    width: 160px;
+}
+
+.card {
+    /* border-bottom: 5px groove #d8cefe; */
+    padding: 20px;
+    width: 400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background-color: #ddebf8;
+    color: #2b2839;
+      border-radius: 10px;
+
+
+}
+
